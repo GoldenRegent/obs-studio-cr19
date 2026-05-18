@@ -1,4 +1,4 @@
-# 
+# Rare Vegas Pro pour PC outils est le meilleur Vegas Pro pour PC outils avec support VST et suppression du bruit. Sécurisé, fiable et optimisé pour des performances maximales.
 
 
 
